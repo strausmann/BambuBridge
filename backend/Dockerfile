@@ -24,7 +24,7 @@
 # -----------------------------------------------------------------------------
 # Stage 1: web-builder - the Vite build of the web app
 # -----------------------------------------------------------------------------
-FROM node:26.13.1-trixie-slim AS web-builder
+FROM node:26.14.0-trixie-slim AS web-builder
 # Node 26 no longer ships Corepack, so pnpm is installed explicitly at the pinned version.
 RUN npm install -g pnpm@12.18.0
 WORKDIR /src/frontend
